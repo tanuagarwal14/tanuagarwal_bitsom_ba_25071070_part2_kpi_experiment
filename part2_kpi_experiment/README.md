@@ -1,5 +1,3 @@
-# Part 2: KPI Framework, Business Experiment Analysis & Decision Recommendation
-
 ## Task 1: Business Problem Statement
 
 The purpose of this experiment is to determine whether the new onboarding and activation campaign should be launched to all users or if the company should continue with the existing onboarding experience.
@@ -47,7 +45,7 @@ Before analyzing the experiment results, the dataset was checked for any data qu
 ---------
 
 
-# Part 2: KPI Framework, Business Experiment Analysis & Decision Recommendation (Overall description of what all is covered in this Part)
+# Part 2: KPI Framework, Business Experiment Analysis & Decision Recommendation 
 
 ## Business Context
 
